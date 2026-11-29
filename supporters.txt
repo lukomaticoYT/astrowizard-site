@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Roy H.
+David Walton
+Ronny Tertnes
+Thomas Kenney
+Conrad S.
+Varghese George
 Stephen Bussell
 Marianna Phelps
 Christopher Kirk
 Robert Kincaid
-Jason @ The Bonsai Garden
-Louise Kaestner
-Paul Brian Harrison
-F_rankie
-SUPRAx321
-Tony Smith
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -541,6 +541,9 @@ Marcio Pereira
 SUPRAx321
 Jason @ The Bonsai Garden
 Christopher Kirk
+James Kerrigan
+Conrad S.
+Thomas Kenney
 [fellowship]
 1949
 1951journey
@@ -915,6 +918,7 @@ David Stein
 David T.
 David Totten
 David Tyra
+David Walton
 David Woods
 Dawn P.
 Dba P.
@@ -1227,7 +1231,6 @@ James C.
 James Champion
 James G. O'Brien, Ph.D.
 James K.
-James Kerrigan
 James Knudson
 James L.
 James O.
@@ -2030,9 +2033,11 @@ Ronald J Van Dyk
 Ronald W. Alter
 Rondle M.
 Ronnie G.
+Ronny Tertnes
 Ross O.
 Rowald N.
 Roy Goring
+Roy H.
 Roy Hornyak
 Roy O.
 RPAstro
@@ -2285,6 +2290,7 @@ Ulrich Z.
 Uwe Schulze
 VagueCraig
 vanAtteveld
+Varghese George
 Vassilios Kapaklis
 Vaughan S.
 Vicki C.
