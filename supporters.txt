@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Dr. Marcus B.
+Matthew Lethbridge
+Robert Swift
+Michael Papa
 Roy H.
 David Walton
 Ronny Tertnes
 Thomas Kenney
 Conrad S.
 Varghese George
-Stephen Bussell
-Marianna Phelps
-Christopher Kirk
-Robert Kincaid
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -544,6 +544,8 @@ Christopher Kirk
 James Kerrigan
 Conrad S.
 Thomas Kenney
+Adam D.
+Dr. Marcus B.
 [fellowship]
 1949
 1951journey
@@ -557,7 +559,6 @@ Aaron Q.
 Aaron Wells
 Adam Berger
 Adam C.
-Adam D.
 Adam H.
 Adam Leach
 Adrian B.
@@ -1635,6 +1636,7 @@ Matthew Bryant
 Matthew G.
 Matthew Hyman
 Matthew K.
+Matthew Lethbridge
 Matthew W.
 Maureen B.
 Mauricio H.
@@ -1668,6 +1670,7 @@ Michael MacFarland
 Michael McTague
 Michael Nugent
 Michael P.
+Michael Papa
 Michael Rechenmacher
 michael ryland
 Michael S.
@@ -2005,6 +2008,7 @@ Robert Plant
 Robert Provencher
 Robert R.
 Robert Spellman
+Robert Swift
 Robert W.
 Robert W. O.
 Robert Winstrom
