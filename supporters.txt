@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Dr. Marcus B.
-Matthew Lethbridge
-Robert Swift
-Michael Papa
-Roy H.
-David Walton
-Ronny Tertnes
-Thomas Kenney
-Conrad S.
-Varghese George
+David Cook, DeekStar Observatory
+Stuart Mair
+Emilio Zandarin
+Thorbjørn Fredriksen
+Dierk Schlawatzki
+Robert Stubenberg
+Phil Johanet
+Gerry Grenier
+Jean Pierre Boeye
+John Kearns
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -546,6 +546,13 @@ Conrad S.
 Thomas Kenney
 Adam D.
 Dr. Marcus B.
+Chris Truesdell
+Jeff K.
+Philip T.
+Bill Wolfert
+John Kearns
+Phil Johanet
+Salil Phadnis
 [fellowship]
 1949
 1951journey
@@ -886,6 +893,7 @@ David Botman
 David Brewer
 David Burrell
 David C.
+David Cook, DeekStar Observatory
 David D.
 David DeCroix
 David E.
@@ -907,6 +915,7 @@ David K.
 David Körber
 David Lysnes
 David M. O.
+David Magee
 David Marks
 David N.
 David Phillipson
@@ -941,8 +950,10 @@ Dew Control
 DHP Radio
 Didier P.
 Didier V. H.
+Dierk Schlawatzki
 Dietmar H.
 Digital Don
+Dino Pellegrini
 Dirk J.
 DJ Warna (House Music Mixes)
 DJGeoff
@@ -1000,6 +1011,7 @@ Elbee
 Elbert McCormick
 ElCap373
 Eliyahu777
+Emilio Zandarin
 Emilkin' Space
 Enrique Gonzales
 Eric C.
@@ -1107,6 +1119,7 @@ Gerard Leeuw
 gerard13mc
 Gerd Waloszek
 GermanAstroGeek
+Gerry Grenier
 Gibert Nicolas
 GibsCorner
 Gil E.
@@ -1169,6 +1182,7 @@ Heinz G.
 Heinz Watzka
 Hello From Dallas
 Helmut Alwin Parnitzke
+Henderson Taylor
 Hendrik B.
 Henri D.
 Henriette C.
@@ -1262,6 +1276,7 @@ Jason P.
 Javi gorriak
 Javier G. O.
 Jean G.
+Jean Pierre Boeye
 Jean TON VAN
 Jean-Claude D.
 Jean-François R.
@@ -1270,7 +1285,6 @@ Jean-Michel Hirschi
 Jeff 'Deadhead Astroman' Weaver
 Jeff Hickok
 Jeff Hino
-Jeff K.
 Jeff McGinniss
 Jeff P.
 Jeff T.
@@ -1676,6 +1690,7 @@ michael ryland
 Michael S.
 Michael Scherman
 Michael Schmidt
+Michael Schock
 Michael Smyth
 Michael T.
 Michael V.
@@ -1872,7 +1887,6 @@ Philip G.
 Philip Gelsheimer
 Philip Kahn
 Philip Lauwerys
-Philip T.
 Philipp
 Philippe F.
 Phillip K.
@@ -2008,6 +2022,7 @@ Robert Plant
 Robert Provencher
 Robert R.
 Robert Spellman
+Robert Stubenberg
 Robert Swift
 Robert W.
 Robert W. O.
@@ -2060,7 +2075,6 @@ S. Ryrie
 S. Tinsley
 Sabine Hildegard Mauer
 Sabine S.
-Salil Phadnis
 Salty & Spice
 Salty Pogue
 Sam Bliss Photography
@@ -2184,6 +2198,7 @@ Stuart G.
 Stuart Glen
 Stuart Hatto
 Stuart M.
+Stuart Mair
 Stuart Sykes
 Studio Pirilö
 Studio_AP
@@ -2228,6 +2243,7 @@ Thomas Statas
 Thomas Türk
 Thomas W.
 Thomas Warren
+Thorbjørn Fredriksen
 Thorsten K.
 Thorsten Klingspor
 Thorsten M.
