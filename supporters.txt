@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Charles Reardon
+Richard Martin
+Przemysław Malak
+James Lewis
+Antony Clements
+Steve McClellan
+Vincent Czajkowski
+Florian Hoffmann
+Donald Sudy
 David Cook, DeekStar Observatory
-Stuart Mair
-Emilio Zandarin
-Thorbjørn Fredriksen
-Dierk Schlawatzki
-Robert Stubenberg
-Phil Johanet
-Gerry Grenier
-Jean Pierre Boeye
-John Kearns
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -553,6 +553,10 @@ Bill Wolfert
 John Kearns
 Phil Johanet
 Salil Phadnis
+Donald Sudy
+Florian Hoffmann
+Antony Clements
+Richard Martin
 [fellowship]
 1949
 1951journey
@@ -766,6 +770,7 @@ Charles F.
 Charles K.
 Charles L.
 Charles P.
+Charles Reardon
 Charles Vadovic
 Charles W.
 Charles Webb
@@ -1248,6 +1253,7 @@ James G. O'Brien, Ph.D.
 James K.
 James Knudson
 James L.
+James Lewis
 James O.
 James R. Wilkinson
 James Randolph
@@ -1902,6 +1908,7 @@ PL
 Pol D.
 Pompilio F.
 Prashanto Mandal
+Przemysław Malak
 Puddu I.
 quantum
 R. Barrett
@@ -2165,6 +2172,7 @@ Steve Davies
 Steve H
 Steve Hubbard
 Steve Kompier
+Steve McClellan
 Steve P. K.
 Steve R.
 Steve Russell
@@ -2322,6 +2330,7 @@ Victoria Bennett
 Ville Toivanen
 Vina G.
 Vincent B.
+Vincent Czajkowski
 Vincent Lecocq
 Vincenzo Territo
 Vittorio V.
