@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Gareth Heathcote
+Suryanarayana Maturi
+Michael Krause
+Bernard Davis
+Randall Dale
+Ive Grbic
+Andre Berger
+Mario Perdue
 Charles Reardon
 Richard Martin
-Przemysław Malak
-James Lewis
-Antony Clements
-Steve McClellan
-Vincent Czajkowski
-Florian Hoffmann
-Donald Sudy
-David Cook, DeekStar Observatory
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -557,6 +557,8 @@ Donald Sudy
 Florian Hoffmann
 Antony Clements
 Richard Martin
+Douglas B.
+Randall Dale
 [fellowship]
 1949
 1951journey
@@ -613,6 +615,7 @@ Amd
 Amit V.
 Amy M.
 Andi S.
+Andre Berger
 Andrea Haku
 Andreas B.
 Andrew
@@ -684,6 +687,7 @@ Ben Mclerran
 Ben Murphy
 Benedict Hirth
 Benjamin V.
+Bernard Davis
 Bernard Hodgkiss
 Bernard Whatman
 Bernardo S. O.
@@ -983,7 +987,6 @@ Doug Davies
 Doug Ham
 Doug P.
 Doug S.
-Douglas B.
 Douglas H.
 Dr. Aby S Charles
 Dr. Christian Zülch
@@ -1093,6 +1096,7 @@ Galactic Paparazzi
 Gallardytor
 Ganesh S.
 Gareth B.
+Gareth Heathcote
 Gareth Stevens
 Gary
 Gary Fletcher
@@ -1226,6 +1230,7 @@ Iulian Oprisescu
 Ivan H.
 Ivan Hancock (ivan_around_aus)
 Ivan T.
+Ive Grbic
 J R Van Mierlo
 J. Arter
 J. Duffy
@@ -1590,6 +1595,7 @@ Margaret Loose
 Marianna Phelps
 Marinus H.
 Mario M.
+Mario Perdue
 Mario V.
 Marj E.
 Mark Bell
@@ -1684,6 +1690,7 @@ Michael Heersche
 Michael K.
 Michael Keschinger
 Michael Kovacs
+Michael Krause
 Michael L.
 Michael Lambert
 Michael MacFarland
@@ -2214,6 +2221,7 @@ Subhadip C.
 SubZero Blasting / Dry Ice Solutions
 Sue B.
 Surag Dange
+Suryanarayana Maturi
 Susan Aylwin
 Susan Schnitzer
 Syed Ahmed Haider
