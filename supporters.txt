@@ -2,6 +2,8 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Ken Weigel
+Sendemeister
 Gareth Heathcote
 Suryanarayana Maturi
 Michael Krause
@@ -10,8 +12,6 @@ Randall Dale
 Ive Grbic
 Andre Berger
 Mario Perdue
-Charles Reardon
-Richard Martin
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -559,6 +559,8 @@ Antony Clements
 Richard Martin
 Douglas B.
 Randall Dale
+Darrell A.
+Robert R.
 [fellowship]
 1949
 1951journey
@@ -881,7 +883,6 @@ Daniele Brotzu
 Danny Frauenhofer (dan__fr)
 Danny Schäffner
 Darrel Charles
-Darrell A.
 Darrell Betts
 Darren Edwards
 Darren W.
@@ -1463,6 +1464,7 @@ Ken Parnell
 Ken Stanback
 Ken Tischler
 Ken Turner
+Ken Weigel
 Kenneth M.
 Kenneth Sall
 Kenneth Vaughn
@@ -2034,7 +2036,6 @@ Robert P.
 Robert Parrish
 Robert Plant
 Robert Provencher
-Robert R.
 Robert Spellman
 Robert Stubenberg
 Robert Swift
@@ -2117,6 +2118,7 @@ seanod42
 Sebastian W.
 Sebastien Couvidat
 Selvakumar M.
+Sendemeister
 SereneScream
 Sergio Abad Luque
 Sergio Mazzi
