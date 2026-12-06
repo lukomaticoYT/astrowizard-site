@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Ken Weigel
-Sendemeister
-Gareth Heathcote
-Sury Maturi
-Michael Krause
-Bernard Davis
-Randall Dale
-Ive Grbic
-Andre Berger
-Mario Perdue
+Harri Heikkinen
+Andrew Saunders
+Ian Haddow
+Deborah Beardall
+Peter Hirsch
+Adrian Reichmuth
+Can Michael Dekker
+Jeff Stewart
+Michael Booth
+Curtis F Kamada
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -561,6 +561,10 @@ Douglas B.
 Randall Dale
 Darrell A.
 Robert R.
+Curtis F Kamada
+Jeff Stewart
+Adrian Reichmuth
+Vincent B.
 [fellowship]
 1949
 1951journey
@@ -631,6 +635,7 @@ Andrew N.
 Andrew Palmer
 Andrew R.
 Andrew Riley
+Andrew Saunders
 Andrew W.
 Andrew Watson
 Andrzej G.
@@ -744,6 +749,7 @@ C. Hudson
 C. O'Neill
 CalPaulie
 Calvin P.
+Can Michael Dekker
 CanD In The Sky
 Carey Hamel
 Carigs
@@ -946,6 +952,7 @@ Dba P.
 Dean S.
 Dean T.
 DeanH
+Deborah Beardall
 Denis Y.
 Dennis DeLisle
 Dennis Means
@@ -1183,6 +1190,7 @@ HansPS
 Harald K.
 Harald Krause
 Harold N.
+Harri Heikkinen
 Hartmut C.
 Healthcare Rescue Pilot
 Hearnz
@@ -1213,6 +1221,7 @@ Ian C.
 Ian Connor
 Ian Crosfill
 Ian F.
+Ian Haddow
 Ian Holloway
 Ian Ippolito
 Ian L.
@@ -1263,6 +1272,7 @@ James Lewis
 James O.
 James R. Wilkinson
 James Randolph
+James Reben
 James Rudick
 James T.
 James W.
@@ -1680,6 +1690,7 @@ Mia J.
 Michael A.
 Michael B.
 Michael Baumstark
+Michael Booth
 Michael C.
 Michael close
 Michael D.
@@ -1872,6 +1883,7 @@ Peter Elonen
 Peter F.
 Peter G Roan
 Peter H.
+Peter Hirsch
 Peter J. K.
 Peter K.
 Peter L.
@@ -2339,7 +2351,6 @@ Victor M. B. L.
 Victoria Bennett
 Ville Toivanen
 Vina G.
-Vincent B.
 Vincent Czajkowski
 Vincent Lecocq
 Vincenzo Territo
