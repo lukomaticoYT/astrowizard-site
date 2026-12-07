@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Mikel L. Matthews
+Erik Doernemann
+Philip Leng
+Hans Smit
+William Palin
+Prof. Wolfgang Walkowiak
+Peter Mundy
+Jim Bangma
+Joe T.D.O
 Harri Heikkinen
-Andrew Saunders
-Ian Haddow
-Deborah Beardall
-Peter Hirsch
-Adrian Reichmuth
-Can Michael Dekker
-Jeff Stewart
-Michael Booth
-Curtis F Kamada
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -565,6 +565,8 @@ Curtis F Kamada
 Jeff Stewart
 Adrian Reichmuth
 Vincent B.
+Jim Bangma
+Daniel Laval
 [fellowship]
 1949
 1951journey
@@ -880,7 +882,6 @@ Daniel Freder
 Daniel G.
 Daniel H.
 Daniel K.
-Daniel Laval
 Daniel Lenardon
 Daniel M.
 Daniel S.
@@ -1039,6 +1040,7 @@ Eric L.
 Eric Lew
 Eric Schuld
 Eric W.
+Erik Doernemann
 Erik V. H. Fotografie
 Ernesto Hernandez
 Ernst H.
@@ -1185,6 +1187,7 @@ Hamid S.
 Hamish Low
 Hans H.
 Hans L.
+Hans Smit
 Hans-Peter Hein
 HansPS
 Harald K.
@@ -1356,6 +1359,7 @@ Joe M.
 Joe Moschella
 Joe Setaro
 Joe T
+Joe T.D.O
 Joe V.
 Joel C.
 JoergBo
@@ -1738,6 +1742,7 @@ Mike Lovett
 Mike N.
 Mike P Nelms
 Mike Weiss
+Mikel L. Matthews
 Ming Lew
 MIRKO BONI
 Miroslaw A. M.
@@ -1890,6 +1895,7 @@ Peter L.
 Peter Lind
 Peter M.
 Peter M. M.
+Peter Mundy
 Peter R.
 Peter Ramirez
 Peter Relf
@@ -1914,6 +1920,7 @@ Philip G.
 Philip Gelsheimer
 Philip Kahn
 Philip Lauwerys
+Philip Leng
 Philipp
 Philippe F.
 Phillip K.
@@ -1929,6 +1936,7 @@ PL
 Pol D.
 Pompilio F.
 Prashanto Mandal
+Prof. Wolfgang Walkowiak
 Przemysław Malak
 Puddu I.
 quantum
@@ -2390,6 +2398,7 @@ William K.
 William Keeler
 William L.
 William Marquardt
+William Palin
 William Rupp
 William S.
 William Stafford
