@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Sam Danigelis
-Steve Sewell
-Shane Rustin
-Paul Fugate II
-Vesa-Pekka Peräkylä
-Peter Berger
-Rama Maganti
-Robert Ochoa
-Viktor Toth
-Baggywrinkle
+Scott Moyer
+Karen Wolfe
+Scott Meyer
+Egidio Maria Vergani
+Richard Shagam
+Matthew Zahler
+George Fazekas
+Stephen Burton
+Ron Smetek
+JGDenver
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -580,6 +580,8 @@ Viktor Toth
 Robert Ochoa
 Peter Berger
 Robert Provencher
+JGDenver
+George Fazekas
 [fellowship]
 1949
 1951journey
@@ -1009,6 +1011,7 @@ Donald Lovett
 Donald Weisbrod
 Dongcopter86
 Doug B.
+Doug Brown
 Doug Davies
 Doug Ham
 Doug P.
@@ -1043,6 +1046,7 @@ Edward Cruz
 Edward Magowan
 Edwin M.
 Edwin Micallef
+Egidio Maria Vergani
 Elbee
 Elbert McCormick
 ElCap373
@@ -1483,6 +1487,7 @@ Kalev P.
 Kallador
 karen smith
 Karen W.
+Karen Wolfe
 Kari T.
 Karl C.
 Karsten J.
@@ -1703,6 +1708,7 @@ Matthew Hyman
 Matthew K.
 Matthew Lethbridge
 Matthew W.
+Matthew Zahler
 Maureen B.
 Mauricio H.
 Maurizio Franceschelli
@@ -2033,6 +2039,7 @@ Richard Murphy
 Richard O'Reilly
 Richard R.
 Richard S.
+Richard Shagam
 Richard's Astrophotography
 Rick BG.
 Rick C.
@@ -2104,6 +2111,7 @@ Roger T.
 Roland Auster
 Ron - N7BBQ
 Ron Murray
+Ron Smetek
 Ron Vargas
 Ronald C.
 Ronald G.
@@ -2150,6 +2158,8 @@ Satoru M.
 Sau W.
 Saulius G.
 Scott G.
+Scott Meyer
+Scott Moyer
 Scott O.
 Scott S.
 Scott Strum
@@ -2205,6 +2215,7 @@ Stephen B.
 Stephen Black
 Stephen Bogue
 Stephen Brereton
+Stephen Burton
 Stephen Bussell
 Stephen C.
 Stephen Channel
