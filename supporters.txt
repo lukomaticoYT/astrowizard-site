@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Scott Moyer
-Karen Wolfe
-Scott Meyer
-Egidio Maria Vergani
-Richard Shagam
-Matthew Zahler
-George Fazekas
-Stephen Burton
-Ron Smetek
-JGDenver
+Steven Harms
+Richard Lao
+Robert Andrews
+Robert Segal
+Andres Tamayo
+Brian McCarthy
+Roland Hofmann
+Michel Hoogstraate
+Andrej Viehöver
+EmTech AS
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -582,6 +582,11 @@ Peter Berger
 Robert Provencher
 JGDenver
 George Fazekas
+Steve Z.
+Robert Segal
+Richard Lao
+Steven Harms
+Robert Neal
 [fellowship]
 1949
 1951journey
@@ -641,6 +646,8 @@ Andi S.
 Andre Berger
 Andrea Haku
 Andreas B.
+Andrej Viehöver
+Andres Tamayo
 Andrew
 Andrew A.
 Andrew Alexander
@@ -676,6 +683,7 @@ Anthony Vassallo
 Anthony Vrtis
 Antoine Appert
 Antoine W.
+Antonio Chiariello
 Antonio Cuellar
 Antonio Pena
 Antonio Torrado
@@ -751,6 +759,7 @@ Brian G.
 Brian Gullett
 Brian H.
 Brian L.
+Brian McCarthy
 Brian R.
 Brian T.
 Brian W.
@@ -1053,6 +1062,7 @@ ElCap373
 Eliyahu777
 Emilio Zandarin
 Emilkin' Space
+EmTech AS
 Enrique Gonzales
 Eric C.
 Eric F.
@@ -1135,6 +1145,7 @@ Gary
 Gary Bartoo
 Gary Fletcher
 Gary Gordon
+Gary Harms
 Gary K.
 Gary Meredith
 Gary P.
@@ -1758,6 +1769,7 @@ Michał
 Michel A.
 Michel Brea
 Michel H.
+Michel Hoogstraate
 Michel J.
 Michel M.
 Michele Curcio
@@ -1798,6 +1810,7 @@ MY CHANNEL TCO
 N. Poirier
 Nachzuchtkorallen24.de
 Nadeem Orrie
+Nader Alexander Kalessi
 Nadine K. B.
 Nathan C.
 Nathan H.
@@ -2044,6 +2057,7 @@ Richard's Astrophotography
 Rick BG.
 Rick C.
 Rick Carver
+Rick Dorsey
 Rick G.
 Rick Grieser
 Rick Murray
@@ -2064,6 +2078,7 @@ Robbo Wilson
 Robert Adams
 Robert Adkins
 Robert Anderson
+Robert Andrews
 Robert B.
 Robert Bain
 Robert De Gannes
@@ -2082,7 +2097,6 @@ Robert Lortie
 Robert M.
 Robert McConnell
 Robert Moore
-Robert Neal
 Robert Newport
 Robert P.
 Robert Parrish
@@ -2109,6 +2123,7 @@ Roger Kiernan
 Roger Nösberger
 Roger T.
 Roland Auster
+Roland Hofmann
 Ron - N7BBQ
 Ron Murray
 Ron Smetek
@@ -2246,7 +2261,6 @@ Steve Sewell
 Steve T
 steve tetlow
 Steve W.
-Steve Z.
 Steve's Woodworking
 Steven A.
 Steven D.
@@ -2404,6 +2418,7 @@ Vincenzo Territo
 Vittorio V.
 Vivien R.
 W K
+Wade Tubman
 Walter G.
 Walter H.
 Walter K.
@@ -2436,6 +2451,7 @@ William Hartwell
 William K.
 William Keeler
 William L.
+William Marchant
 William Marquardt
 William Palin
 William Rupp
