@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Steven Harms
-Richard Lao
-Robert Andrews
-Robert Segal
-Andres Tamayo
-Brian McCarthy
-Roland Hofmann
-Michel Hoogstraate
-Andrej Viehöver
-EmTech AS
+William west
+Robert Wedgeworth
+Joshua Lake
+Alessandro Arosio
+Eric Miramontes
+Sascha Somodji
+David Mayes
+Mark Gutchen
+Karen Johnson
+Beerlynoticeable
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -587,6 +587,11 @@ Robert Segal
 Richard Lao
 Steven Harms
 Robert Neal
+Andrew James
+Karen Johnson
+Alessandro Arosio
+Darrel Charles
+Helmut Alwin Parnitzke
 [fellowship]
 1949
 1951journey
@@ -713,11 +718,13 @@ B. Clark Williams
 B.S.
 badgerag
 Baggywrinkle
+Barry
 Barry Gaunt
 Barry Underwood
 Batłomiej B.
 Baz S.
 Beejay
+Beerlynoticeable
 Ben Mclerran
 Ben Murphy
 Benedict Hirth
@@ -917,7 +924,6 @@ Daniel Taormina (FamilyDrones)
 Daniele Brotzu
 Danny Frauenhofer (dan__fr)
 Danny Schäffner
-Darrel Charles
 Darrell Betts
 Darren Edwards
 Darren W.
@@ -963,6 +969,7 @@ David Lysnes
 David M. O.
 David Magee
 David Marks
+David Mayes
 David N.
 David Phillipson
 David Purcell
@@ -1071,6 +1078,7 @@ Eric Hamburg
 Eric Holstein
 Eric L.
 Eric Lew
+Eric Miramontes
 Eric Schuld
 Eric W.
 Erik Doernemann
@@ -1236,7 +1244,6 @@ Hedley Wright Photography
 Heinz G.
 Heinz Watzka
 Hello From Dallas
-Helmut Alwin Parnitzke
 Henderson Taylor
 Hendrik B.
 Henri D.
@@ -1469,6 +1476,7 @@ joseph strona
 Joseph T.
 Joseph V.
 Josh Byrne
+Joshua Lake
 Joshua Spotts
 Josiah J.
 Josiah Julin
@@ -1663,6 +1671,7 @@ Mark De Spain
 Mark G.
 Mark Gainey
 Mark Gascoigne
+Mark Gutchen
 Mark H.
 Mark Hertel
 Mark Hubbard
@@ -2106,6 +2115,7 @@ Robert Stubenberg
 Robert Swift
 Robert W.
 Robert W. O.
+Robert Wedgeworth
 Robert Winstrom
 Robert Wood
 Robert Z.
@@ -2169,6 +2179,7 @@ Sandor S.
 Sandrine G.
 Sarath Perera
 Sascha Kückelmann
+Sascha Somodji
 Satoru M.
 Sau W.
 Saulius G.
@@ -2457,6 +2468,7 @@ William Palin
 William Rupp
 William S.
 William Stafford
+William west
 William Z.
 Wim L.
 Winfried Wohlmuth
