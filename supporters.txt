@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-William west
-Robert Wedgeworth
-Joshua Lake
-Alessandro Arosio
-Eric Miramontes
-Sascha Somodji
-David Mayes
-Mark Gutchen
-Karen Johnson
-Beerlynoticeable
+Hayman Video Tours
+Dave Mermelstein
+Stephen Cansdale
+Joshua MacNamara
+Dale Shunk
+James Murray
+Philip Davis
+Richard Alton
+Jerrold Brandon
+Kenneth Robinson
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -592,6 +592,9 @@ Karen Johnson
 Alessandro Arosio
 Darrel Charles
 Helmut Alwin Parnitzke
+Jerrold Brandon
+Joshua MacNamara
+Dave Mermelstein
 [fellowship]
 1949
 1951journey
@@ -630,6 +633,7 @@ Alan H
 alan henfling
 Alan L.
 Alan Luger
+Alan McLaughlin
 Alan Moore
 Alan Sheiness
 Alan T.
@@ -904,6 +908,7 @@ Dahonis
 Dakota Starry Nights
 Dale C.
 Dale R.
+Dale Shunk
 Damon Bridges
 Dan D.
 Dan H.
@@ -1237,6 +1242,7 @@ Harald Krause
 Harold N.
 Harri Heikkinen
 Hartmut C.
+Hayman Video Tours
 Healthcare Rescue Pilot
 Hearnz
 Hechima
@@ -1315,6 +1321,7 @@ James K.
 James Knudson
 James L.
 James Lewis
+James Murray
 James O.
 James R. Wilkinson
 James Randolph
@@ -1527,6 +1534,7 @@ Ken Tischler
 Ken Turner
 Ken Weigel
 Kenneth M.
+Kenneth Robinson
 Kenneth Sall
 Kenneth Woods
 Kenny
@@ -1968,6 +1976,7 @@ Phil Marshall
 Phil May
 Phil Pinel
 Philip A.
+Philip Davis
 Philip G.
 Philip Gelsheimer
 Philip Kahn
@@ -2041,6 +2050,7 @@ Rhett W.
 Ricardo G. M.
 Riccardo B.
 Richard A.
+Richard Alton
 Richard B.
 Richard Branson
 Richard Bright
@@ -2244,6 +2254,7 @@ Stephen Brereton
 Stephen Burton
 Stephen Bussell
 Stephen C.
+Stephen Cansdale
 Stephen Channel
 Stephen Coveney
 Stephen D.
