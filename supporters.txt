@@ -2,6 +2,7 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Wojciech Ryłacz
 Alan Blackwell
 Mark Belfield
 R Edward Croteau
@@ -11,7 +12,6 @@ Hayman Video Tours
 Dave Mermelstein
 Stephen Cansdale
 Joshua MacNamara
-Dale Shunk
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -599,6 +599,7 @@ Mike Saemisch
 Paweł Ł.
 JoergBo
 Karen Wolfe
+Wojciech Ryłacz
 [fellowship]
 1949
 1951journey
