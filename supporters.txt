@@ -2,6 +2,7 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Alan Blackwell
 Mark Belfield
 R Edward Croteau
 Sean Ramprashad
@@ -11,7 +12,6 @@ Dave Mermelstein
 Stephen Cansdale
 Joshua MacNamara
 Dale Shunk
-James Murray
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -630,6 +630,7 @@ Agustin N.
 Aikya S.
 AKCatholic
 AL
+Alan Blackwell
 Alan Cook
 Alan D.
 Alan Fitzsimmons
