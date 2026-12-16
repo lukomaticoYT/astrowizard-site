@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Mark Belfield
+R Edward Croteau
+Sean Ramprashad
+Mike Saemisch
 Hayman Video Tours
 Dave Mermelstein
 Stephen Cansdale
 Joshua MacNamara
 Dale Shunk
 James Murray
-Philip Davis
-Richard Alton
-Jerrold Brandon
-Kenneth Robinson
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -595,6 +595,10 @@ Helmut Alwin Parnitzke
 Jerrold Brandon
 Joshua MacNamara
 Dave Mermelstein
+Mike Saemisch
+Paweł Ł.
+JoergBo
+Karen Wolfe
 [fellowship]
 1949
 1951journey
@@ -1414,7 +1418,6 @@ Joe T
 Joe T.D.O
 Joe V.
 Joel C.
-JoergBo
 JoeTourist
 Johann D.
 Johannes J. D.
@@ -1513,7 +1516,6 @@ Kalev P.
 Kallador
 karen smith
 Karen W.
-Karen Wolfe
 Kari T.
 Karl C.
 Karsten J.
@@ -1669,6 +1671,7 @@ Mario M.
 Mario Perdue
 Mario V.
 Marj E.
+Mark Belfield
 Mark Bell
 Mark Brown
 Mark C.
@@ -1930,7 +1933,6 @@ Pauline W.
 Paulo B. G.
 Pavels Novikovs
 Pavol Horinka
-Paweł Ł.
 PCW Chambers
 Per Bohlin
 Per Petersson
@@ -2001,6 +2003,7 @@ Prof. Wolfgang Walkowiak
 Przemysław Malak
 Puddu I.
 quantum
+R Edward Croteau
 R. Barrett
 R. Barter
 R. Bianchi
@@ -2204,6 +2207,7 @@ Scott Wuenstel
 scott1958tube
 sdself
 Sean M.
+Sean Ramprashad
 seanod42
 Sebastian W.
 Sebastien Couvidat
