@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Daniel Boyd
+Nicolas Kuhn
+Bill Flaherty
+Steve (Vmax)
+Rainer Lobinger
+Colin Boyle
+Myron China
+Alexander Loddoch
 Wojciech Ryłacz
 Alan Blackwell
-Mark Belfield
-R Edward Croteau
-Sean Ramprashad
-Mike Saemisch
-Hayman Video Tours
-Dave Mermelstein
-Stephen Cansdale
-Joshua MacNamara
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -600,6 +600,9 @@ Paweł Ł.
 JoergBo
 Karen Wolfe
 Wojciech Ryłacz
+Alexander Loddoch
+Steve (Vmax)
+Nicolas Kuhn
 [fellowship]
 1949
 1951journey
@@ -752,6 +755,7 @@ Bertrand D.
 Bevon S.
 Bil Kelly
 Bill Childs
+Bill Flaherty
 Bill M.
 Bill Thiessen
 Bjoern I.
@@ -884,6 +888,7 @@ Clive I.
 Clive Norton
 cmjames294
 Colin B.
+Colin Boyle
 Colin Hunter
 ColleenvR
 Conrad C.
@@ -923,6 +928,7 @@ Dan Mosher
 Dane Liston
 Daniel Abbuehl
 Daniel Bechtel
+Daniel Boyd
 Daniel Freder
 Daniel G.
 Daniel H.
@@ -1829,6 +1835,7 @@ Murlin G.
 Murray Fox Photography
 Muzza
 MY CHANNEL TCO
+Myron China
 N. Poirier
 Nachzuchtkorallen24.de
 Nadeem Orrie
@@ -2025,6 +2032,7 @@ Raffaele Bertone
 Rainbow Cottage Artworks
 Rainer Brodmann
 Rainer Kuban
+Rainer Lobinger
 Ralf Marschallinger
 Ralph Kimball
 Ralph Metcalf
