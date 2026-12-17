@@ -2,6 +2,7 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Maciej Wójcik
 Daniel Boyd
 Nicolas Kuhn
 Bill Flaherty
@@ -11,7 +12,6 @@ Colin Boyle
 Myron China
 Alexander Loddoch
 Wojciech Ryłacz
-Alan Blackwell
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -1649,6 +1649,7 @@ M.Frazier
 m0e
 M1Az26
 Mac Bowden
+Maciej Wójcik
 Mad Martian
 Mahmood Khan
 Malcolm Brandon
