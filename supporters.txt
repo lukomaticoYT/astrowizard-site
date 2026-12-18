@@ -2,6 +2,9 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Bernard
+Michael
+Curly_Bill
 Fernando Felipe
 Ian McNaughton
 Paul Harrington
@@ -9,9 +12,6 @@ Maciej Wójcik
 Daniel Boyd
 Nicolas Kuhn
 Bill Flaherty
-Steve (Vmax)
-Rainer Lobinger
-Colin Boyle
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -742,6 +742,7 @@ Ben Mclerran
 Ben Murphy
 Benedict Hirth
 Benjamin V.
+Bernard
 Bernard Davis
 Bernard Hodgkiss
 Bernard Whatman
@@ -904,6 +905,7 @@ CraigyBoy1960
 Crandell O.
 CreepsUTrust
 CryptoPounder4
+Curly_Bill
 Cygnus Reactor
 Cynthia N.
 Cyril C.
@@ -1762,6 +1764,7 @@ Mel Martin
 Melgigg
 Melvyn Davis
 Mia J.
+Michael
 Michael A.
 Michael B.
 Michael Baumstark
