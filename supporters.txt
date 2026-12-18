@@ -2,6 +2,9 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Fernando Felipe
+Ian McNaughton
+Paul Harrington
 Maciej Wójcik
 Daniel Boyd
 Nicolas Kuhn
@@ -9,9 +12,6 @@ Bill Flaherty
 Steve (Vmax)
 Rainer Lobinger
 Colin Boyle
-Myron China
-Alexander Loddoch
-Wojciech Ryłacz
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -1118,6 +1118,7 @@ Fabio Dolia
 Fabio Freirias
 Fabio Marcantonio
 Fabrice Betti
+Fernando Felipe
 Fernando P.
 Filip Jakubiak
 Flightlogic
@@ -1289,6 +1290,7 @@ Ian Holloway
 Ian Ippolito
 Ian L.
 Ian MacDonald
+Ian McNaughton
 Ian Minch
 Ian Noel Pace
 Ian Smissen
@@ -1924,6 +1926,7 @@ Paul Farricker
 Paul Freitas
 Paul Fugate II
 Paul H.
+Paul Harrington
 Paul Hookings
 Paul Humberstone
 Paul L.
