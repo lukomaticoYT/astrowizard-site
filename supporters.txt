@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+AskDaddyAstro
+Aldo Daniel Penela
+Juan Ramon Gasion Polo
+Laurence Lasky
+Carl Lovre
+Kathy
 Bernard
 Michael
 Curly_Bill
 Fernando Felipe
-Ian McNaughton
-Paul Harrington
-Maciej Wójcik
-Daniel Boyd
-Nicolas Kuhn
-Bill Flaherty
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -649,6 +649,7 @@ Alan T.
 Alaric Thompson
 Alastair Hensman
 Albert T.
+Aldo Daniel Penela
 Alessandro C.
 Alex Liu
 Alex P.
@@ -709,6 +710,7 @@ Arkadiusz Milewski
 Arne B.
 Arno F.
 Arun A.
+AskDaddyAstro
 Astr0mink/NomadicAstronomy
 AstraOrionis
 Astro Bowie
@@ -805,6 +807,7 @@ Carey Hamel
 Carigs
 Carl
 Carl B.
+Carl Lovre
 Carl P.
 Carlo Pezzarossa
 Carlos A.
@@ -1507,6 +1510,7 @@ José Javier Aranda
 JR
 Juan C. S. A.
 Juan D. P. A.
+Juan Ramon Gasion Polo
 Juan T.
 jue
 Jules Humpheson
@@ -1532,6 +1536,7 @@ Kari T.
 Karl C.
 Karsten J.
 Kathleen Cavell
+Kathy
 kbaker6253
 Keith Johnson
 Keith R.
@@ -1595,6 +1600,7 @@ Lars Brange
 LaurelP
 Laurence C.
 Laurence G.
+Laurence Lasky
 Laurie C.
 Laurie G.
 Lawrence Gray
