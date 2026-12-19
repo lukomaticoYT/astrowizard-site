@@ -1,16 +1,16 @@
 {
-  "build_date": "2026-11-28",
-  "version": "1.1.0",
+  "build_date": "2026-12-19",
+  "version": "1.2.0",
   "channel": "beta",
-  "windows": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-11-28/StackingWizard.exe",
+  "windows": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard.exe",
   "page": "https://astrowizard.lukomatico.com/stackingwizard.html",
-  "mac": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-11-28/StackingWizard-mac.zip",
-  "mac_intel": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-11-28/StackingWizard-mac-Intel.zip",
-  "linux": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-11-28/StackingWizard-Linux-x86_64.tar.gz",
+  "mac": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-mac.zip",
+  "mac_intel": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-mac-Intel.zip",
+  "linux": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-Linux-x86_64.tar.gz",
   "sha256": {
-    "windows": "4dd3d7a371d5d4e625617cbfc441ec774cd4b5144b47cf50ea23ce13f1b1abdb",
-    "mac": "9c2ca23e3c6e83ac665e6512c951ea0563ccb56c004dabd4c72045fa9c52f300",
-    "mac_intel": "76793b8f21b0ea39a64992cbdbaa616889ed0b99135d15b7a96856eb5b5e67c6",
-    "linux": "fb6f3bfa18b6f8203e636b3b3e6715c813a83daed3173a4062d6082878263d15"
+    "windows": "7bbf759f369490cae82cf32a0d451932e8504a3ee8536156698c88a9c65455a0",
+    "mac": "5448ec8a0a9506a9a1bbe84435a80d00117bde522cff3356b4d64e53485fb8ab",
+    "mac_intel": "af816e98911fef68942f5bf8710105f92d69f795752c8ff7f6378f07a22bb1c4",
+    "linux": "66f2ca5572b17d3ae218a0d23e709a4e05b2708c042948bc50819cbdd9b8237c"
   }
 }
