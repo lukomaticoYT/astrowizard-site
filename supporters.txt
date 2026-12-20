@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Ed Quinlan
+Enrico Minari
+Bob LaFleur
+Wolfgang Henrichen
+Stephen Hansen
 AskDaddyAstro
 Aldo Daniel Penela
 Juan Ramon Gasion Polo
 Laurence Lasky
 Carl Lovre
-Kathy
-Bernard
-Michael
-Curly_Bill
-Fernando Felipe
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -603,6 +603,8 @@ Wojciech Ryłacz
 Alexander Loddoch
 Steve (Vmax)
 Nicolas Kuhn
+Paul M.
+Ed Quinlan
 [fellowship]
 1949
 1951journey
@@ -766,6 +768,7 @@ Blaine Williams
 Blair Davis
 Bo Sundin
 Bob G.
+Bob LaFleur
 Bob Messenger
 Bob P.
 BortleZero
@@ -1092,6 +1095,7 @@ Eliyahu777
 Emilio Zandarin
 Emilkin' Space
 EmTech AS
+Enrico Minari
 Enrique Gonzales
 Eric C.
 Eric F.
@@ -1939,7 +1943,6 @@ Paul Harrington
 Paul Hookings
 Paul Humberstone
 Paul L.
-Paul M.
 Paul Maddocks
 Paul O.
 Paul Patterson
@@ -2287,6 +2290,7 @@ Stephen Coveney
 Stephen D.
 Stephen Fox
 Stephen H.
+Stephen Hansen
 Stephen La.
 Stephen Ly.
 Stephen M.
@@ -2511,6 +2515,7 @@ William Z.
 Wim L.
 Winfried Wohlmuth
 Wolfgang B.
+Wolfgang Henrichen
 wonderweb123
 Worm43
 wreckdiveruk
