@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Tyler Pearson
+Michele Fadda
+Bill Cooke
+Mike Harvey
+Zdravko Aust
+Peter Pleimfeldner
+Stefan Röder
+Bill Simpson
+Amrendra Kumar
 L Gao
-Karel Napravnik
-Peter Allenspach
-Morey Gers
-Ed Quinlan
-Enrico Minari
-Bob LaFleur
-Wolfgang Henrichen
-Stephen Hansen
-AskDaddyAstro
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -607,6 +607,10 @@ Paul M.
 Ed Quinlan
 Peter Allenspach
 Mohammed Althaqib
+Amrendra Kumar
+Manfred Würzner
+Mike Harvey
+Bill Cooke
 [fellowship]
 1949
 1951journey
@@ -764,6 +768,7 @@ Bil Kelly
 Bill Childs
 Bill Flaherty
 Bill M.
+Bill Simpson
 Bill Thiessen
 Bjoern I.
 Blaine Williams
@@ -1675,7 +1680,6 @@ malcolm cable
 Malcolm T.
 Manfred Forster
 Manfred S.
-Manfred Würzner
 Manoj J.
 Manuel A. F. C.
 Manuel M.
@@ -1821,6 +1825,7 @@ Michel Hoogstraate
 Michel J.
 Michel M.
 Michele Curcio
+Michele Fadda
 Michie
 Mika Narinen
 Mike
@@ -1986,6 +1991,7 @@ Peter Lind
 Peter M.
 Peter M. M.
 Peter Mundy
+Peter Pleimfeldner
 Peter R.
 Peter Ramirez
 Peter Relf
@@ -2274,6 +2280,7 @@ Starting Out in Astrophotography
 Stefan D.
 Stefan P.
 Stefan R.
+Stefan Röder
 Stefano D.
 Steffen S.
 Steinhaus T.
@@ -2445,6 +2452,7 @@ Troy S.
 Tudor A.
 Tyler Ivanco
 Tyler Leuenhagen
+Tyler Pearson
 Ufdring
 Ujjwal D.
 Uladzimir A.
@@ -2532,6 +2540,7 @@ Yoshihiro Shizuya
 Youri Groothuizen
 Yvan Van Hoorickx
 Zac McClary
+Zdravko Aust
 Zoltan D.
 zonedzero
 Zooke
