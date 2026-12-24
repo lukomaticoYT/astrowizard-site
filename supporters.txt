@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
-Daniel Bartlett
-Brian Tate
-Leonard Jensen
-Reinhard Wallner
-Chad Cervinski
-Ronald Pepitone
-Tyler Pearson
-Michele Fadda
-Bill Cooke
-Mike Harvey
+Terence Rigg
+“Starting to shine” -  Mark Clacy
+Denis Boursillon
+Mariusz Boruch
+Gary Villa
+Jim Chelton
+Mark Frankland
+John Nickerson
+Jose Ramon Portela Yañez
+William Leiserowitz
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -615,6 +615,9 @@ Ernst K.
 Mark Prentice
 Jeff Hickok
 Hayman Video Tours
+Mike N.
+Mark Frankland
+Gary Villa
 [fellowship]
 1949
 1951journey
@@ -1028,6 +1031,7 @@ Dean S.
 Dean T.
 DeanH
 Deborah Beardall
+Denis Boursillon
 Denis Y.
 Dennis DeLisle
 Dennis Means
@@ -1419,6 +1423,7 @@ Jessica M.
 Jesus B.
 Jesus Bermudez Gutierrez
 Jim Anderson
+Jim Chelton
 Jim G.
 Jim Gage
 Jim H.
@@ -1481,6 +1486,7 @@ John M.
 John McSorley
 John Minicky
 John Mozdziers
+John Nickerson
 John Noble
 John Osborne
 John Pavlic
@@ -1503,6 +1509,7 @@ Jordi Solaz
 Jose Alves
 Jose Guasch Sanchez
 Jose Pedrero
+Jose Ramon Portela Yañez
 Joseph Brown
 Joseph C.
 Joseph Carrabine
@@ -1706,6 +1713,7 @@ Marinus H.
 Mario M.
 Mario Perdue
 Mario V.
+Mariusz Boruch
 Marj E.
 Mark Belfield
 Mark Bell
@@ -1837,7 +1845,6 @@ Mike B.
 Mike Ball
 Mike Broussard
 Mike Lovett
-Mike N.
 Mike P Nelms
 Mike Weiss
 Mikel L. Matthews
@@ -2377,6 +2384,7 @@ Tamás Nagy
 Ted D.
 Ted G.
 Tennessee Carmel-Veilleux
+Terence Rigg
 TexasEngineerScotty
 Text and Telescope
 Thanasis M.
@@ -2522,6 +2530,7 @@ William Hartwell
 William K.
 William Keeler
 William L.
+William Leiserowitz
 William Marchant
 William Marquardt
 William Palin
@@ -2553,4 +2562,5 @@ Zooke
 Álvaro H. V.
 Árpád Szabó
 Étienne P.
+“Starting to shine” -  Mark Clacy
 承禎 汪
