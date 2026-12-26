@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+James Hankins
+David Murphy
+Stewart Redman
+Michael Fudge
+John Lowery
+Jim Wilson
 Terence Rigg
 “Starting to shine” -  Mark Clacy
 Denis Boursillon
 Mariusz Boruch
-Gary Villa
-Jim Chelton
-Mark Frankland
-John Nickerson
-Jose Ramon Portela Yañez
-William Leiserowitz
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -618,6 +618,8 @@ Hayman Video Tours
 Mike N.
 Mark Frankland
 Gary Villa
+John Lowery
+Michael Fudge
 [fellowship]
 1949
 1951journey
@@ -1012,6 +1014,7 @@ David M. O.
 David Magee
 David Marks
 David Mayes
+David Murphy
 David N.
 David Phillipson
 David Purcell
@@ -1356,6 +1359,7 @@ James Brennan
 James C.
 James Champion
 James G. O'Brien, Ph.D.
+James Hankins
 James K.
 James Knudson
 James L.
@@ -1433,6 +1437,7 @@ Jim O.
 Jim PC
 Jim Smith
 Jim Waltman
+Jim Wilson
 Jimmy Leon
 Jimmy R.
 JLRC
@@ -2353,6 +2358,7 @@ Steven Thorpe
 Steven Wilden
 Steven Z.
 Stewart Doyle
+Stewart Redman
 stillman3
 Strangeskys
 StrummerJoe
