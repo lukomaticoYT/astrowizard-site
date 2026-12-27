@@ -2,6 +2,7 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Gerry Hall
 James Hankins
 David Murphy
 Stewart Redman
@@ -11,7 +12,6 @@ Jim Wilson
 Terence Rigg
 “Starting to shine” -  Mark Clacy
 Denis Boursillon
-Mariusz Boruch
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -1229,6 +1229,7 @@ gerard13mc
 Gerd Waloszek
 GermanAstroGeek
 Gerry Grenier
+Gerry Hall
 Gibert Nicolas
 GibsCorner
 Gil E.
