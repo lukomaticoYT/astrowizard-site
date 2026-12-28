@@ -2,6 +2,8 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Bruce King
+Maurizio Chiappi
 Gerry Hall
 James Hankins
 David Murphy
@@ -10,8 +12,6 @@ Michael Fudge
 John Lowery
 Jim Wilson
 Terence Rigg
-“Starting to shine” -  Mark Clacy
-Denis Boursillon
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -809,6 +809,7 @@ Brian Tate
 Brian W.
 Bruce B.
 Bruce Blakeslee
+Bruce King
 Bruce S.
 Bruno Marques
 Bryan Conley
@@ -1791,6 +1792,7 @@ Matthew W.
 Matthew Zahler
 Maureen B.
 Mauricio H.
+Maurizio Chiappi
 Maurizio Franceschelli
 Maurizio T.
 Mauro Roccoberton
