@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Nigel Gibbins
+The Puchitor
+Ronald J Maniglia
+Andrew Claude Bell
+Adrian de Bear
+David Da Costa
 Bruce King
 Maurizio Chiappi
 Gerry Hall
 James Hankins
-David Murphy
-Stewart Redman
-Michael Fudge
-John Lowery
-Jim Wilson
-Terence Rigg
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -638,6 +638,7 @@ Adam Leach
 Adrian B.
 Adrian Boone
 Adrian Brunt
+Adrian de Bear
 Adrian G.
 Adrian N.
 Adrian S.
@@ -689,6 +690,7 @@ Andrew A.
 Andrew Alexander
 Andrew C.
 Andrew Clark
+Andrew Claude Bell
 Andrew L.
 Andrew McLaren
 Andrew N.
@@ -991,6 +993,7 @@ David Burrell
 David C.
 David Cook, DeekStar Observatory
 David D.
+David Da Costa
 David DeCroix
 David E.
 David Evans
@@ -1915,6 +1918,7 @@ Nicola Locatelli
 Nicolai Embach
 Nigel Blunt
 Nigel Finch
+Nigel Gibbins
 Nigel S.
 NikonJax
 Nino D.
@@ -2209,6 +2213,7 @@ Ron Smetek
 Ron Vargas
 Ronald C.
 Ronald G.
+Ronald J Maniglia
 Ronald J Van Dyk
 Ronald Pepitone
 Ronald W. Alter
@@ -2399,6 +2404,7 @@ Text and Telescope
 Thanasis M.
 The Astrollarium
 The Ook
+The Puchitor
 Theo K.
 Theodore Bade
 Theresa M. Fisher
