@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Mark Balderrama
+Alan Gosling
+Peter Brownsea
+Jessie James
 Nigel Gibbins
 The Puchitor
 Ronald J Maniglia
 Andrew Claude Bell
 Adrian de Bear
 David Da Costa
-Bruce King
-Maurizio Chiappi
-Gerry Hall
-James Hankins
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -620,6 +620,7 @@ Mark Frankland
 Gary Villa
 John Lowery
 Michael Fudge
+Alan Gosling
 [fellowship]
 1949
 1951journey
@@ -1429,6 +1430,7 @@ Jerry Black
 Jerry Smith
 Jerzy N.
 Jessica M.
+Jessie James
 Jesus B.
 Jesus Bermudez Gutierrez
 Jim Anderson
@@ -1725,6 +1727,7 @@ Mario Perdue
 Mario V.
 Mariusz Boruch
 Marj E.
+Mark Balderrama
 Mark Belfield
 Mark Bell
 Mark Brown
@@ -2001,6 +2004,7 @@ Pete Marshall
 Peter A.
 Peter Arnold
 Peter Black
+Peter Brownsea
 Peter D.
 Peter Elonen
 Peter F.
