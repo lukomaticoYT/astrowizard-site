@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+John Northover
+Richard Bratt
+Patrick Martin
+Chris Greenfield
+Paul Anceau
+Chris Cashwell
+James Caldwell
+Ron Harpham
+Richard Pearce
 Mark Balderrama
-Alan Gosling
-Peter Brownsea
-Jessie James
-Nigel Gibbins
-The Puchitor
-Ronald J Maniglia
-Andrew Claude Bell
-Adrian de Bear
-David Da Costa
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -878,12 +878,14 @@ Chorge1972
 Chris
 Chris - Astro La Vista
 Chris B.
+Chris Cashwell
 Chris Chollak
 Chris Claxton
 Chris G.
 Chris Gadwah
 Chris Gillard
 Chris Green
+Chris Greenfield
 Chris J.
 Chris M.
 Chris O.
@@ -1363,6 +1365,7 @@ James Baskett
 James Bonser
 James Brennan
 James C.
+James Caldwell
 James Champion
 James G. O'Brien, Ph.D.
 James Hankins
@@ -1500,6 +1503,7 @@ John Minicky
 John Mozdziers
 John Nickerson
 John Noble
+John Northover
 John Osborne
 John Pavlic
 John R.
@@ -1955,10 +1959,12 @@ Pascal E.
 Pascal Morenas Prevost
 Pascal Segouffin
 Patrick E.
+Patrick Martin
 Patrick Matheson
 Patrick Verheij
 Patrick Wiechmann
 Patrizio C.
+Paul Anceau
 Paul Atkins
 Paul B.
 Paul Batstone
@@ -2120,6 +2126,7 @@ Richard A.
 Richard Alton
 Richard B.
 Richard Branson
+Richard Bratt
 Richard Bright
 Richard C.
 Richard Carner
@@ -2136,6 +2143,7 @@ Richard M.
 Richard Morris
 Richard Murphy
 Richard O'Reilly
+Richard Pearce
 Richard R.
 Richard S.
 Richard Shagam
@@ -2212,6 +2220,7 @@ Roger T.
 Roland Auster
 Roland Hofmann
 Ron - N7BBQ
+Ron Harpham
 Ron Murray
 Ron Smetek
 Ron Vargas
