@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Alan Ledford
+Russ Genzmer
+Christopher Young
+Clive Hodgson
 John Northover
 Richard Bratt
 Patrick Martin
 Chris Greenfield
 Paul Anceau
 Chris Cashwell
-James Caldwell
-Ron Harpham
-Richard Pearce
-Mark Balderrama
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -621,6 +621,9 @@ Gary Villa
 John Lowery
 Michael Fudge
 Alan Gosling
+Stephen Bogue
+Christopher Young
+Tom K.
 [fellowship]
 1949
 1951journey
@@ -660,6 +663,7 @@ Alan Fitzsimmons
 Alan H
 alan henfling
 Alan L.
+Alan Ledford
 Alan Luger
 Alan McLaughlin
 Alan Moore
@@ -915,6 +919,7 @@ Clayton Ostler
 Clifton Beasley
 Clint Mayes
 Clive C.
+Clive Hodgson
 Clive I.
 Clive Norton
 cmjames294
@@ -2245,6 +2250,7 @@ Rudolf Reinhardt
 Rui C.
 Rumour Has it
 RURIOSTE
+Russ Genzmer
 Russ McNulty
 Russell Cleroux
 Ryan Collins
@@ -2329,7 +2335,6 @@ Stephan Langhans
 Stephan Sosik
 Stephen B.
 Stephen Black
-Stephen Bogue
 Stephen Brereton
 Stephen Burton
 Stephen Bussell
@@ -2461,7 +2466,6 @@ Timothy Middendorf
 Tobi K.
 Tobias W.
 Tom Gray
-Tom K.
 Tom Me
 Tom Surgalski
 Tomato
