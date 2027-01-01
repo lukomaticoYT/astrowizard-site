@@ -1,6 +1,6 @@
 {
-  "build_date": "2026-12-19",
-  "version": "1.2.0",
+  "build_date": "2027-01-01",
+  "version": "1.2.1",
   "windows": "https://github.com/lukomaticoYT/astrowizard-releases/releases/latest/download/AstroWizard.exe",
   "mac": "https://github.com/lukomaticoYT/astrowizard-releases/releases/latest/download/AstroWizard-mac.zip",
   "linux": "https://github.com/lukomaticoYT/astrowizard-releases/releases/latest/download/AstroWizard-Linux-x86_64.tar.gz",
@@ -13,9 +13,9 @@
     "linux": "https://drive.google.com/uc?export=download&id=1l6qXGG6qvLwsWeTIhH3smUH_qA5SbrAU"
   },
   "sha256": {
-    "windows": "1b59d79ae4f30f0b96addb763104016a436211d3d10ada31e489b1060f26b8ca",
-    "mac": "7228eb3907c80125e9c345e99117d0b037180ec0237be3f18b88ce20dd4e767c",
-    "mac_intel": "8307f86f477987873666b30e83e83974a877b2bc0b313d79c634e23e7f61e386",
-    "linux": "35f8b7c7bdfb05ed2af7344b31e84aab937415df14c8ed6eebdde6c3fe5cd6d1"
+    "windows": "4fa202522da2b6019b18fce72c357eb5c636cce02e3c1df2e1ec2d1cc919c0d4",
+    "mac": "e7425bf076b0386c0f29f86a252dd71340d256042f4be63a7494ba012bceaf29",
+    "mac_intel": "26b02c32a155c5fb95cc44044e95f8c363ba55b26d7c5ed8092b8a631d54afbe",
+    "linux": "ebd383b8a04c59cf681b3453074bcb8093317b949ae4f66e54038f530fbf8029"
   }
 }

@@ -1,16 +1,16 @@
 {
-  "build_date": "2026-12-19",
-  "version": "1.2.0",
-  "channel": "beta",
-  "windows": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard.exe",
+  "build_date": "2027-01-01",
+  "version": "1.2.1",
+  "channel": "stable",
+  "windows": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-2027-01-01/StackingWizard.exe",
   "page": "https://astrowizard.lukomatico.com/stackingwizard.html",
-  "mac": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-mac.zip",
-  "mac_intel": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-mac-Intel.zip",
-  "linux": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-beta-2026-12-19/StackingWizard-Linux-x86_64.tar.gz",
+  "mac": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-2027-01-01/StackingWizard-mac.zip",
+  "mac_intel": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-2027-01-01/StackingWizard-mac-Intel.zip",
+  "linux": "https://github.com/lukomaticoYT/astrowizard-releases/releases/download/stackingwizard-2027-01-01/StackingWizard-Linux-x86_64.tar.gz",
   "sha256": {
-    "windows": "7bbf759f369490cae82cf32a0d451932e8504a3ee8536156698c88a9c65455a0",
-    "mac": "5448ec8a0a9506a9a1bbe84435a80d00117bde522cff3356b4d64e53485fb8ab",
-    "mac_intel": "af816e98911fef68942f5bf8710105f92d69f795752c8ff7f6378f07a22bb1c4",
-    "linux": "66f2ca5572b17d3ae218a0d23e709a4e05b2708c042948bc50819cbdd9b8237c"
+    "windows": "686f4b307f2f548fb2b247b79b49777811872a01a1285425eafa26446f7d653b",
+    "mac": "795489b6fac5025bfae50c79ecd69d318f479584186f7f3f4e7cd00842eeee69",
+    "mac_intel": "3d85c205e7aea049434d35b68ebadef3360a9509ad66e154750f5bad6e62d587",
+    "linux": "7f744be1a54b5ad8353c3e06d5804687bb7c6ce81e84f87e8334156883173c90"
   }
 }
