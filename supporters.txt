@@ -2,16 +2,16 @@
 # To change or remove your name: message Luke - done the same day.
 # '#' lines are comments. Sections: [recent] [legends] [fellowship].
 [recent]
+Marcel Goering
+Rowland Spear
+James Pavitt
+Danny Cheng
+Anthony T Morse
 Alan Ledford
 Russ Genzmer
 Christopher Young
 Clive Hodgson
 John Northover
-Richard Bratt
-Patrick Martin
-Chris Greenfield
-Paul Anceau
-Chris Cashwell
 [legends]
 Pete's Astrophotography
 Blake (ThisOne)
@@ -624,6 +624,7 @@ Alan Gosling
 Stephen Bogue
 Christopher Young
 Tom K.
+James Pavitt
 [fellowship]
 1949
 1951journey
@@ -722,6 +723,7 @@ Anne G.
 AnneBWPhotography
 Anthony Duin
 Anthony Phipps
+Anthony T Morse
 Anthony Vassallo
 Anthony Vrtis
 Antoine Appert
@@ -977,6 +979,7 @@ Daniel S.
 Daniel Schoenicke
 Daniel Taormina (FamilyDrones)
 Daniele Brotzu
+Danny Cheng
 Danny Frauenhofer (dan__fr)
 Danny Schäffner
 Darrell Betts
@@ -1720,6 +1723,7 @@ Manuel P. F.
 Mapleseed Gallery
 Marc Cram
 Marc S.
+Marcel Goering
 Marcel P.
 Marcelo A.
 Marcin B.
@@ -2240,6 +2244,7 @@ Ronnie G.
 Ronny Tertnes
 Ross O.
 Rowald N.
+Rowland Spear
 Roy Goring
 Roy H.
 Roy Hornyak
